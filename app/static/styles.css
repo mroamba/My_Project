@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #0b0d12; color: #e6e8ef; }
+.container { max-width: 900px; margin: 32px auto; padding: 0 16px; }
+h1 { margin: 0 0 16px; font-size: 28px; }
+form { background: #121521; border: 1px solid #2a3142; border-radius: 12px; padding: 16px; }
+.row { margin-bottom: 12px; }
+.row label { display: block; margin-bottom: 6px; color: #b9c0d4; }
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+input[type="text"], input[type="number"], select, input[type="file"] { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid #2a3142; background: #0f1320; color: #e6e8ef; }
+button { appearance: none; border: 0; background: #3b82f6; color: white; padding: 10px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+button:hover { background: #2563eb; }
+#preview { margin-top: 16px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+.preview-card { background: #121521; border: 1px solid #2a3142; border-radius: 12px; padding: 12px; }
+.preview-card img { max-width: 100%; height: auto; display: block; }
+.meta { font-size: 12px; color: #8d97ad; margin-top: 8px; }
